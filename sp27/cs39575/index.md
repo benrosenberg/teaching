@@ -35,7 +35,7 @@ If you need to contact me, please reach out via email. Please put "CSCI 39575" i
 
 Course website:
 
-[https://benrosenberg.info/teaching/sp26/csci39575.html](https://benrosenberg.info/teaching/sp26/csci39575.html)
+[https://benrosenberg.info/teaching/sp27/csci39575.html](https://benrosenberg.info/teaching/sp27/csci39575.html)
 
 -   Lecture notes/slides will be posted on the course website.
 -   Assignment materials will be posted on the course website.
