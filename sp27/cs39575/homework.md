@@ -1,6 +1,6 @@
 ---
 title: CSCI 39575 SP 2027
-author: "[Go to homepage](https://benrosenberg.info/teaching/sp26/cs39575/index.html)"
+author: "[Go to homepage](https://benrosenberg.info/teaching/sp27/cs39575/index.html)"
 date: "Last updated: 2026-12-06"
 css: "../../style.css"
 toc: true
