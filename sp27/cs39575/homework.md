@@ -1,9 +1,9 @@
 ---
 title: CSCI 39575 SP 2027
 author: "[Go to homepage](https://benrosenberg.info/teaching/sp27/cs39575/index.html)"
-date: "Last updated: 2026-12-06"
+date: "Last updated: 2026-12-07"
 css: "../../style.css"
-toc: true
+toc: false
 ---
 
 # Homeworks
@@ -24,3 +24,9 @@ Homework grading:
 - Homeworks will be brief, with at most 2 or 3 questions per topic. These questions will target understanding more, and be more proof-based, as a complement to the shorter questions from the quizzes.
 - Rather than requiring submission of homeworks with every topic, homeworks will combine several topics, meaning that there will be only 3 or 4 total homework assignments. This allows for some more flexibility on when you work on the assignments.
 - Homework submissions that are of sufficient effort will receive full credit. Sufficient effort means every question is attempted, showing your logical steps and thought process, even if your final conclusion isn't entirely correct. Leaving a proof blank or writing a single sentence is not sufficient effort.
+
+## Assignments
+
+Homework assignments will be available for download here as they are released.
+
+(Nothing released yet.)

@@ -1,7 +1,7 @@
 ---
 title: CSCI 39575 SP 2027
 author: Course homepage
-date: "Last updated: 2026-12-06"
+date: "Last updated: 2026-12-07"
 css: "../../style.css"
 toc: true
 ---
@@ -33,9 +33,7 @@ If you need to contact me, please reach out via email. Please put "CSCI 39575" i
 
 # Course materials
 
-Course website:
-
-[https://benrosenberg.info/teaching/sp27/csci39575.html](https://benrosenberg.info/teaching/sp27/csci39575.html)
+Course website (you're already on it): [https://benrosenberg.info/teaching/sp27/csci39575.html](https://benrosenberg.info/teaching/sp27/csci39575.html)
 
 -   Lecture notes/slides will be posted on the course website.
 -   Assignment materials will be posted on the course website.
