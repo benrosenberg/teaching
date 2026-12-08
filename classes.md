@@ -1,12 +1,12 @@
 ---
 title: Teaching
 author: "[Ben Rosenberg](https://benrosenberg.info/)"
-date: "Last updated: 2026-12-06"
+date: "Last updated: 2026-12-07"
 css: "style.css"
 toc: false
 ---
 
-## SP 2026
+## SP 2027
 
 - [CS 39575: Graph Theory](https://benrosenberg.info/teaching/sp27/cs39575/index.html)
 
